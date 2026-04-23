@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #FFFFFF; /* Fundo branco puro */
+    color: #000000; /* Texto principal preto */
+}
+
+/* Header */
+header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    height: 80px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+img {
+    margin-left: 30px;
+    height: 150px; /* Ajuste a altura conforme sua imagem original */
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+/* Botão de Login: Fundo laranja, texto preto */
+.login {
+    background-color: #DDA13E; /* Laranja do logo */
+    color: #000000; /* Texto preto para contraste */
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    margin-right: 30px;
+}
+
+.login:hover {
+    background-color: #000000; /* Preto no hover */
+    color: #DDA13E; /* Laranja no hover */
+}
+
+/* Espaçamento com vídeo responsivo */
+.espacamento-principal {
+    width: 100%;
+    min-height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    background-color: #F4F4F9; /* Fundo cinza muito claro para o vídeo */
+}
+
+.video-container {
+    width: 90%;
+    max-width: 1200px;
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+}
+
+/* Faixa Superior com Texto: Fundo branco */
+.faixa-superior {
+    background-color: #FFFFFF;
+    border-top: 1px solid #EEEEEE;
+    color: #000000;
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 10%;
+}
+
+.conteudo-texto {
+    max-width: 1000px;
+    text-align: center;
+}
+
+/* Título laranja */
+.conteudo-texto h2 {
+    margin-bottom: 20px;
+    color: #DDA13E;
+}
+
+.conteudo-texto p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Faixa Inferior: Fundo cinza claro */
+.faixa-inferior {
+    background-color: #F4F4F9;
+    border-top: 1px solid #EEEEEE;
+    color: #000000;
+    width: 100%;
+    height: 400px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Quadrados: Fundo branco, borda laranja */
+.quadrado-item {
+    width: 250px;
+    height: 250px;
+    background-color: #FFFFFF;
+    border: 3px solid #DDA13E; /* Borda laranja */
+    color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, background-color 0.3s;
+}
+
+/* Efeito de hover usando o Preto e Verde do logo */
+.quadrado-item:hover {
+    transform: translateY(-5px);
+    background-color: #000000;
+    color: #DDA13E;
+}
+
+/* Footer: Usando o Preto do logo */
+footer {
+    height: 500px;
+    background-color: #000000; /* Preto do logo */
+    color: #FFFFFF; /* Texto branco para contraste */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.footer-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info {
+    flex: 1;
+    max-width: 450px;
+}
+
+/* Título do footer laranja */
+.footer-info h2 {
+    color: #DDA13E;
+    margin-bottom: 20px;
+}
+
+.footer-info p {
+    margin-bottom: 12px;
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.footer-map {
+    width: 450px;
+    height: 450px; 
+    background-color: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #DDA13E; /* Moldura laranja no mapa */
+}
+
+.footer-map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
